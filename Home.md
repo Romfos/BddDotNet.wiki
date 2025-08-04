@@ -1,7 +1,7 @@
 # Welcome to BddDotNet
 BddDotNet is modern and opensource BDD framework for C# and .NET with gherkin support
 
-# Alternatives
+# Alternative implementations
 - [Reqnroll](https://github.com/reqnroll/Reqnroll)
 - [Specflow](https://www.nuget.org/packages/specflow/) (Deprecated, source code no longer available)
 
