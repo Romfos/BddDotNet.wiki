@@ -3,4 +3,4 @@
 **Setup**
 
 * [Setup ‐ prerequisites](https://github.com/Romfos/BddDotNet/wiki/Setup-%E2%80%90-prerequisites)
-* [Setup .NET 8 project with Gherkin support](https://github.com/Romfos/BddDotNet/wiki/Basic-setup-.NET-8--project-with-Gherkin-support)
+* [Setup .NET 8 project with Gherkin support](https://github.com/Romfos/BddDotNet/wiki/Setup-.NET-8-project-with-Gherkin-support)
