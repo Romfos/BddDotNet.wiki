@@ -7,7 +7,7 @@
 
 **BddDotNet**
 
-* [Configuration & DI container]()
+* [Configuration]()
 * [Scenario]()
 * [Steps]()
 
