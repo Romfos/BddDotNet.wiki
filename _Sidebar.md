@@ -7,7 +7,7 @@
 
 **BddDotNet**
 
-* [Configuration](https://github.com/Romfos/BddDotNet/wiki/BddDotNet-%E2%80%90-Configuration)
+* [Configuration & basic usage](https://github.com/Romfos/BddDotNet/wiki/BddDotNet-%E2%80%90-Configuration-&-basic-usage)
 
 **BddDotNet.Extensibility**
 * [ITestContext](https://github.com/Romfos/BddDotNet/wiki/BddDotNet.Extensibility-%E2%80%90-ITestContext)
