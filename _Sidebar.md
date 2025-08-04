@@ -14,4 +14,4 @@
 
 **BddDotNet.Gherkin.SourceGenerator**
 
-* [Configuration](https://github.com/Romfos/BddDotNet/wiki/BddDotNet.Gherkin.SourceGenerator-%E2%80%90-Configuration)
+* [Configuration & basic usage](https://github.com/Romfos/BddDotNet/wiki/BddDotNet.Gherkin.SourceGenerator-%E2%80%90-Configuration-&-basic-usage)
