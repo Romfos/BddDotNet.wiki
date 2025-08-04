@@ -1,0 +1,94 @@
+0. Before project setup make sure that you install requried prerequisites: [Setup ‐ prerequisites](https://github.com/Romfos/BddDotNet/wiki/Setup-%E2%80%90-prerequisites)
+1. Create new Console in Visual Studio or via .NET cli
+
+<img width="893" height="601" alt="image" src="https://github.com/user-attachments/assets/f5147fd8-32d5-481e-b038-9974ac0f965a" />
+
+2. Install required nuget packages
+- https://www.nuget.org/packages/BddDotNet
+- https://www.nuget.org/packages/BddDotNet.Gherkin.SourceGenerator
+
+As the resoult your .NET project should looks like 
+```csproj
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFrameworks>net8.0</TargetFrameworks>
+    <OutputType>Exe</OutputType>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="BddDotNet" Version="1.0.0-beta2" />
+    <PackageReference Include="BddDotNet.Gherkin.SourceGenerator" Version="1.0.0-beta2" />
+  </ItemGroup>
+
+</Project>
+```
+
+3. Configure test application in Program.cs. Example
+```csharp
+using BddDotNet;
+using DemoApp;
+using Microsoft.Testing.Platform.Builder;
+
+var builder = await TestApplication.CreateBuilderAsync(args);
+
+var services = builder.AddBddDotNet();
+services.SourceGeneratedGherkinScenarios();
+services.SourceGeneratedGherkinSteps();
+
+using var testApp = await builder.BuildAsync();
+return await testApp.RunAsync();
+```
+
+4. Now you can add your `Feature1.feature` files in application
+
+For example you can add Feature1.feature:
+```gherkin
+Feature: Feature1
+
+A short summary of the feature
+
+@tag1
+Scenario: demo scenario
+    Given this is simple given step
+    When this is simple when step
+    Then this is simple then step
+```
+
+4. Add services with steps
+
+For example you can add `Steps.cs` with following content:
+```csharp
+using BddDotNet.Gherkin;
+
+namespace DemoApp.Steps;
+
+internal sealed class Steps
+{
+    [Given("this is simple given step")]
+    public void Step1()
+    {
+    }
+
+    [When("this is simple when step")]
+    public void Step2()
+    {
+    }
+
+    [Then("this is simple then step")]
+    public void Step3()
+    {
+    }
+}
+
+```
+
+As the result your solution explorer could looks like this
+
+<img width="181" height="148" alt="image" src="https://github.com/user-attachments/assets/5cb3ae99-991b-4afc-9a4d-b049bd70c8d7" />
+
+If you will trey to run you application you will see that you scenario is executed
+
+<img width="984" height="290" alt="image" src="https://github.com/user-attachments/assets/65f2c61e-9e7a-4c99-acc9-fb2a26559878" />
