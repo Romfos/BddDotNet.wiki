@@ -20,7 +20,7 @@ As the resoult your .NET project should looks like
 
   <ItemGroup>
     <PackageReference Include="BddDotNet" Version="1.0.0-beta2" />
-    <PackageReference Include="BddDotNet.Gherkin.SourceGenerator" Version="1.0.0-beta2" />
+    <PackageReference Include="BddDotNet.Gherkin.SourceGenerator" Version="1.0.0-beta2" PrivateAssets="all" />
   </ItemGroup>
 
 </Project>
@@ -89,6 +89,6 @@ As the result your solution explorer could looks like this
 
 <img width="165" height="125" alt="image" src="https://github.com/user-attachments/assets/dfb8cf8b-9dd0-4b18-9049-b4514d5ca8a9" />
 
-If you will trey to run you application you will see that you scenario is executed
+If you will try to run you application you will see that you scenario is executed
 
 <img width="984" height="290" alt="image" src="https://github.com/user-attachments/assets/65f2c61e-9e7a-4c99-acc9-fb2a26559878" />
