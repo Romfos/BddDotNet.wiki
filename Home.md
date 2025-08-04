@@ -1,1 +1,22 @@
-Welcome to the BddDotNet wiki!
+# Welcome to BddDotNet
+BddDotNet is modern and opensource BDD framework for C# and .NET with gherkin support
+
+# Alternatives
+- [Reqnroll](https://github.com/reqnroll/Reqnroll)
+- Specflow (Deprecated, source code no longer available)
+
+# Key points
+
+Comparing with Reqnroll (or Specflow, other popular framework in .NET Ecosystem) this framework has following difference:
+-	Microsoft.Extensions.* based
+-	Microsoft testing platform as a backend. No hell with different unit tests providers.
+-	Source generator for features compilation & step registration
+-	Code first approach with builder pattern
+-	Extensibility via public interfaces and DI
+- Modular. Small and fast library. All extra features are provided as separate nuget packages
+-	No reflection usage (or quite limited)
+-	Support .NET 8+ (.NET 9 is a recommended option) and .NET Framework 4.7.2+ 
+-	AOT & Trimming friendly. More info: [Native AOT deployment](https://learn.microsoft.com/en-us/dotnet/core/deploying/native-aot/)
+-	Nullable reference types and other modern dotnet features support
+
+
