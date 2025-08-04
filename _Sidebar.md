@@ -8,8 +8,6 @@
 **BddDotNet**
 
 * [Configuration]()
-* [Scenario]()
-* [Steps]()
 
 **BddDotNet.Extensibility**
 * [ITestContext]()
