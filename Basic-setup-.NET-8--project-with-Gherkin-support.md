@@ -87,7 +87,7 @@ internal sealed class Steps
 
 As the result your solution explorer could looks like this
 
-<img width="181" height="148" alt="image" src="https://github.com/user-attachments/assets/5cb3ae99-991b-4afc-9a4d-b049bd70c8d7" />
+<img width="165" height="125" alt="image" src="https://github.com/user-attachments/assets/dfb8cf8b-9dd0-4b18-9049-b4514d5ca8a9" />
 
 If you will trey to run you application you will see that you scenario is executed
 
