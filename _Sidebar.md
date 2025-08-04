@@ -11,6 +11,9 @@
 * [Scenario]()
 * [Steps]()
 
+**BddDotNet.Extensibility**
+* [ITestContext]()
+
 **BddDotNet.Gherkin.SourceGenerator**
 
 * [Configuration]()
