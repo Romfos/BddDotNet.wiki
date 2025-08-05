@@ -14,4 +14,4 @@
 
 **BddDotNet.Gherkin.SourceGenerator**
 
-* [How to enable gherkin support](https://github.com/Romfos/BddDotNet/wiki/Enabling-Gherkin-support)
+* [Enabling Gherkin support](https://github.com/Romfos/BddDotNet/wiki/Enabling-Gherkin-support)
