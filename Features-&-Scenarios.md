@@ -1,0 +1,26 @@
+# Description
+
+Features & scenarios are core conception in BddDotNet.
+You can thing about features as a collection of scenarios related to one problem
+Scenario is a single executable unit in BddDotNet
+
+# How to add a scenario
+
+To add a scenario you need to use `Scenario` extension method on this `IServiceCollection`.
+
+For example this is scenario with 3 steps:
+```csharp
+services.Scenario<Program>("feature1", "scenario1", async context =>
+{
+    await context.Given("this is given step");
+    await context.When("this is when step");
+    await context.Then("this is then step");
+});
+```
+
+# Feature class type
+
+Generic argument `<Program>` in this api is a Type of services related to current feature
+
+
+
