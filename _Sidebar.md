@@ -7,7 +7,7 @@
 
 **BddDotNet**
 * [Microsoft.Testing.Platform](https://github.com/Romfos/BddDotNet/wiki/Microsoft.Testing.Platform)
-* [Configuration & basic usage](https://github.com/Romfos/BddDotNet/wiki/BddDotNet-%E2%80%90-Configuration-&-basic-usage)
+* [Features & Scenarios](https://github.com/Romfos/BddDotNet/wiki/Features-&-Scenarios)
 
 **BddDotNet.Extensibility**
 * [ITestContext](https://github.com/Romfos/BddDotNet/wiki/BddDotNet.Extensibility-%E2%80%90-ITestContext)
