@@ -1,6 +1,10 @@
-# How to configure source generated features & steps
+# How to enable gherkin support
 
-0. **Prerequisite**. Nuget package `BddDotNet.Gherkin.SourceGenerator` should be installed
+0. **Prerequisites**. Setup BddDotNet project
+1. Add `BddDotNet.Gherkin.SourceGenerator` nuget package
+```
+<PackageReference Include="BddDotNet.Gherkin.SourceGenerator" Version="1.0.0-beta2" />
+```
 1. Add using directive with you assembly name to `Program.cs` file
 2. Use `SourceGeneratedGherkinScenarios` and `SourceGeneratedGherkinSteps` extensions for configuration
 
