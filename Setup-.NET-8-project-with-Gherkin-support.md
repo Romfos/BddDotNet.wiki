@@ -1,4 +1,4 @@
-0. Before project setup make sure that you install requried prerequisites: [Setup ‐ prerequisites](https://github.com/Romfos/BddDotNet/wiki/Setup-%E2%80%90-prerequisites)
+0. Before project setup make sure that you install requried prerequisites: [Prerequisites](https://github.com/Romfos/BddDotNet/wiki/Prerequisites)
 1. Create new Console application in Visual Studio or via .NET cli
 
 <img width="893" height="601" alt="image" src="https://github.com/user-attachments/assets/f5147fd8-32d5-481e-b038-9974ac0f965a" />
