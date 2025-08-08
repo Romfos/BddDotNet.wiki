@@ -43,5 +43,27 @@ services.Scenario<ScenarioTests>("feature1", "scenario1", async context =>
 });
 ```
 
+# Gherkin data table argument
 
+You can use tables is gherkin to pass data arguments
+
+```gherkin
+When set following values:
+| Name                  | Value      |
+| checkout > first name | first_name |
+| checkout > last name  | last_name  |
+```
+
+As the result you can get this data in step as last `string[][]` argument
+
+```csharp
+[When(@"set following values:")]
+public async Task WhenSetFollowingValuesToFields(string[][] values)
+{
+    foreach (var (path, value) in values.AsNameValueTable())
+    {
+        await routingService.GetComponent<ISetValue<string>>(path).SetValueAsync(value);
+    }
+}
+```
 
