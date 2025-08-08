@@ -10,7 +10,7 @@ public interface IArgumentTransformation
 }
 ```
 
-# When it could be usefull
+# When it could be useful
 
 You can create class for argument transformation. For example this class will convert `string` argument to `int`
 
