@@ -20,7 +20,8 @@ services.Scenario<Program>("feature1", "scenario1", async context =>
 
 # Feature class type
 
-Generic argument `<Program>` in this api is a Type of services related to current feature
+Generic argument `<Program>` in this api is a type related to current feature where it was declared. 
+This is needed for discoverability like assembly name, namespace, e.t.c
 
 
 
