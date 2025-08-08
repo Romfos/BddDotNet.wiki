@@ -13,6 +13,7 @@
 **BddDotNet.Extensibility**
 * [ITestContext](https://github.com/Romfos/BddDotNet/wiki/BddDotNet.Extensibility-%E2%80%90-ITestContext)
 
-**BddDotNet.Gherkin.SourceGenerator**
+**Gherkin**
 
 * [Enabling Gherkin support](https://github.com/Romfos/BddDotNet/wiki/Enabling-Gherkin-support)
+* [Enabling C# expressions for gherkin scenarios](https://github.com/Romfos/BddDotNet/wiki/Enabling-C%23-expressions-for-gherkin-scenarios)
