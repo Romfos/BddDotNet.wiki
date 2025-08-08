@@ -12,7 +12,7 @@ public interface ITestContext
 }
 ```
 
-# How can you use it
+# When it could be useful
 
 You can inject this interface from step definitions to get feature & scenario names for current executable scenario
 
