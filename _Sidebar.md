@@ -12,7 +12,7 @@
 
 **Extensibility**
 * [ITestContext](https://github.com/Romfos/BddDotNet/wiki/BddDotNet.Extensibility-%E2%80%90-ITestContext)
-* [IArgumentTransformation](IArgumentTransformati)
+* [IArgumentTransformation](https://github.com/Romfos/BddDotNet/wiki/IArgumentTransformation)
 
 **Gherkin**
 
