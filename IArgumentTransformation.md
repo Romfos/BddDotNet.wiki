@@ -10,11 +10,13 @@ public interface IArgumentTransformation
 }
 ```
 
-# How can you use it
+# When it could be usefull
 
 You can create class for argument transformation. For example this class will convert `string` argument to `int`
 
-1) Create argument transformation class.  For example this class will convert `string` argument to `int`
+# Example of usage
+
+1) Create argument transformation class
 ```csharp
 internal sealed class IntegerArgumentTransformation : IArgumentTransformation
 {
