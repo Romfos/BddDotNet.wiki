@@ -46,7 +46,7 @@ services.CSharpExpressions<Expressions>();
 using var testApp = await builder.BuildAsync();
 return await testApp.RunAsync();
 ```
-# How it works
+# Impact
 
 It uses Roslyn api from `Microsoft.CodeAnalysis.CSharp.Scripting` nuget package. Some important moments:
 1) Unfortunately this package is not AOT\Trimmed compatible. By this reason this feature cannot be used is AOT\Trimmed applications.
