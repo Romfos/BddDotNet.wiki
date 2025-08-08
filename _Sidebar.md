@@ -10,7 +10,7 @@
 * [Features & Scenarios](https://github.com/Romfos/BddDotNet/wiki/Features-&-Scenarios)
 * [Scenario steps](https://github.com/Romfos/BddDotNet/wiki/Scenario-steps)
 
-**BddDotNet.Extensibility**
+**Extensibility**
 * [ITestContext](https://github.com/Romfos/BddDotNet/wiki/BddDotNet.Extensibility-%E2%80%90-ITestContext)
 
 **Gherkin**
