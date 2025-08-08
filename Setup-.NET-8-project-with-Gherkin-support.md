@@ -11,17 +11,20 @@ As the resoult your .NET project should looks like
 ```csproj
 <Project Sdk="Microsoft.NET.Sdk">
 
-  <PropertyGroup>
-    <TargetFrameworks>net8.0</TargetFrameworks>
-    <OutputType>Exe</OutputType>
-    <ImplicitUsings>enable</ImplicitUsings>
-    <Nullable>enable</Nullable>
-  </PropertyGroup>
+	<PropertyGroup>
+		<TargetFrameworks>net8.0</TargetFrameworks>
+		<OutputType>Exe</OutputType>
+		<ImplicitUsings>enable</ImplicitUsings>
+		<Nullable>enable</Nullable>
+	</PropertyGroup>
 
-  <ItemGroup>
-    <PackageReference Include="BddDotNet" Version="1.0.0-beta2" />
-    <PackageReference Include="BddDotNet.Gherkin.SourceGenerator" Version="1.0.0-beta2" PrivateAssets="all" />
-  </ItemGroup>
+	<ItemGroup>
+		<PackageReference Include="BddDotNet" Version="1.0.0-beta2" />
+		<PackageReference Include="BddDotNet.Gherkin.SourceGenerator" Version="1.0.0-beta5">
+			<PrivateAssets>all</PrivateAssets>
+			<IncludeAssets>runtime; build; native; contentfiles; analyzers</IncludeAssets>
+		</PackageReference>
+	</ItemGroup>
 
 </Project>
 ```
@@ -29,7 +32,6 @@ As the resoult your .NET project should looks like
 3. Configure test application in Program.cs. Example
 ```csharp
 using BddDotNet;
-using DemoApp;
 using Microsoft.Testing.Platform.Builder;
 
 var builder = await TestApplication.CreateBuilderAsync(args);
@@ -61,8 +63,6 @@ Scenario: demo scenario
 
 For example you can add `Steps.cs` with following content:
 ```csharp
-using BddDotNet.Gherkin;
-
 namespace DemoApp.Steps;
 
 internal sealed class Steps
