@@ -1,6 +1,6 @@
 # Description
 
-Features & scenarios are core conception in BddDotNet.
+Features & scenarios are core conceptions in BddDotNet.
 You can thing about features as a collection of scenarios related to one problem
 Scenario is a single executable unit in BddDotNet
 
