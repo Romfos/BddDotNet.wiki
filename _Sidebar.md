@@ -16,4 +16,4 @@
 **Gherkin**
 
 * [Enabling Gherkin support](https://github.com/Romfos/BddDotNet/wiki/Enabling-Gherkin-support)
-* [Enabling C# expressions for gherkin scenarios](https://github.com/Romfos/BddDotNet/wiki/Enabling-C%23-expressions-for-gherkin-scenarios)
+* [Enabling C# expressions for arguments](https://github.com/Romfos/BddDotNet/wiki/Enabling-C%23-expressions-for-gherkin-scenarios)
