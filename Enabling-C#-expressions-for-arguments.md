@@ -34,7 +34,7 @@ public sealed class Expressions
 3) Call `CSharpExpressions<TypeWithExpressisns>()` extension method on `IServiceCollection` type in Program.cs
 ```csharp
 using BddDotNet;
-using BddDotNet.CSharpExpressions;
+using BddDotNet.Gherkin.CSharpExpressions;
 using Microsoft.Testing.Platform.Builder;
 using PlaywrightApp;
 
