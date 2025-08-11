@@ -7,7 +7,7 @@
 - https://www.nuget.org/packages/BddDotNet
 - https://www.nuget.org/packages/BddDotNet.Gherkin.SourceGenerator
 
-As the resoult your .NET project should looks like 
+As the result your .NET project file should looks like:
 ```csproj
 <Project Sdk="Microsoft.NET.Sdk">
 
@@ -44,9 +44,9 @@ using var testApp = await builder.BuildAsync();
 return await testApp.RunAsync();
 ```
 
-4. Now you can add your `Feature1.feature` files in application
+4. Adding `*.feature` files
 
-For example you can add Feature1.feature:
+For example you can add `Feature1.feature` file in your application with following content:
 ```gherkin
 Feature: Feature1
 
@@ -59,7 +59,7 @@ Scenario: demo scenario
     Then this is simple then step
 ```
 
-4. Add services with steps
+4. Adding step services
 
 For example you can add `Steps.cs` with following content:
 ```csharp
@@ -70,16 +70,19 @@ internal sealed class Steps
     [Given("this is simple given step")]
     public void Step1()
     {
+        Console.WriteLine("This is a simple given step.");
     }
 
     [When("this is simple when step")]
     public void Step2()
     {
+        Console.WriteLine("This is a simple when step.");
     }
 
     [Then("this is simple then step")]
     public void Step3()
     {
+        Console.WriteLine("This is a simple then step.");
     }
 }
 
@@ -91,4 +94,4 @@ As the result your solution explorer could looks like this
 
 If you will try to run you application you will see that you scenario is executed
 
-<img width="984" height="290" alt="image" src="https://github.com/user-attachments/assets/65f2c61e-9e7a-4c99-acc9-fb2a26559878" />
+<img width="994" height="337" alt="image" src="https://github.com/user-attachments/assets/e2e818ca-af79-4f6e-bfe1-ab4a1328029c" />
