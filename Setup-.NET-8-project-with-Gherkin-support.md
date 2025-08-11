@@ -19,8 +19,8 @@ As the resoult your .NET project should looks like
 	</PropertyGroup>
 
 	<ItemGroup>
-		<PackageReference Include="BddDotNet" Version="1.0.0-beta5" />
-		<PackageReference Include="BddDotNet.Gherkin.SourceGenerator" Version="1.0.0-beta5">
+		<PackageReference Include="BddDotNet" Version="1.0.0" />
+		<PackageReference Include="BddDotNet.Gherkin.SourceGenerator" Version="1.0.0">
 			<PrivateAssets>all</PrivateAssets>
 			<IncludeAssets>runtime; build; native; contentfiles; analyzers</IncludeAssets>
 		</PackageReference>
