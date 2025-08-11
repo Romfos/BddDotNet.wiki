@@ -94,4 +94,4 @@ As the result your solution explorer could looks like this
 
 If you will try to run you application you will see that you scenario is executed
 
-<img width="994" height="337" alt="image" src="https://github.com/user-attachments/assets/e2e818ca-af79-4f6e-bfe1-ab4a1328029c" />
+<img alt="image" src="https://github.com/user-attachments/assets/e2e818ca-af79-4f6e-bfe1-ab4a1328029c" />
