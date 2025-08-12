@@ -23,7 +23,7 @@ BddDotNet support only Visual Studio 2022+ or Visual Studio Code. Older versions
 
 ## 4. Need to setup `LangVersion` project property
 
-We recommend setup `LangVersion` to at least `12`. We recommend set it to `latest`. [Configure C# language version](https://learn.microsoft.com/en-us/dotnet/csharp/language-reference/configure-language-version). Example:
+Need to have `LangVersion` at least `12` as minimum. We recommend set it to `latest`. [Configure C# language version](https://learn.microsoft.com/en-us/dotnet/csharp/language-reference/configure-language-version). Example:
 ```csproj
 <Project>
   <PropertyGroup>
