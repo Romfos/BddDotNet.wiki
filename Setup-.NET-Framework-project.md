@@ -2,7 +2,8 @@
 > We recommend to use .NET 8+ runtime if possible. Use .NET Framework only if no other option.
 
 .NET Framework project setup is the same as for .NET 8, but it require some additional configuration.
-Main guide: [Setup .NET 8 project with Gherkin support](https://github.com/Romfos/BddDotNet/wiki/Setup-.NET-8-project-with-Gherkin-support)
+
+Main guide for project setup: [Setup .NET 8 project with Gherkin support](https://github.com/Romfos/BddDotNet/wiki/Setup-.NET-8-project-with-Gherkin-support)
 
 ## 1. Minimal supported version of .NET Framework is 4.7.2
 
