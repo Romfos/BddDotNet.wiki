@@ -10,17 +10,17 @@ Target framework should be at least `net472`. We recommend to use latest if poss
 
 Official MS guide: [Framework targeting overview](https://learn.microsoft.com/en-us/visualstudio/ide/visual-studio-multi-targeting-overview)
 
-## 3. .NET SDK should be installed and used for project building
+## 2. .NET SDK should be installed and used for project building
 
 BddDotNet support only [.NET project SDKs](https://learn.microsoft.com/en-us/dotnet/core/project-sdk/overview) and uses [Source Generators](https://devblogs.microsoft.com/dotnet/introducing-c-source-generators/) for Gherkin support
 
 by this reason .NET 8+ SDK should be installed and used for building even if you are using .NET Framework as a runtime
 
-## 4. Modern versions of Visual Studio are required
+## 3. Modern versions of Visual Studio are required
 
 BddDotNet support only Visual Studio 2022+ or Visual Studio Code. Older versions of Visual Studio are not tested and not supported
 
-## 5. Need to setup `LangVersion` project property
+## 4. Need to setup `LangVersion` project property
 
 We recommend setup `LangVersion` to at least `12`. We recommend set it to `latest`. [Configure C# language version](https://learn.microsoft.com/en-us/dotnet/csharp/language-reference/configure-language-version). Example:
 ```csproj
