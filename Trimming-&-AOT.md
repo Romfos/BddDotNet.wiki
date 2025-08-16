@@ -1,8 +1,8 @@
 # What is it about?
 
 Microsoft have good articles about these technologies:
-- Native AOT deployment. https://learn.microsoft.com/en-us/dotnet/core/deploying/native-aot
-- Trim self-contained deployments and executables. https://learn.microsoft.com/en-us/dotnet/core/deploying/trimming/trim-self-contained
+- [Native AOT deployment](https://learn.microsoft.com/en-us/dotnet/core/deploying/native-aot)
+- [Trim self-contained deployments and executables](https://learn.microsoft.com/en-us/dotnet/core/deploying/trimming/trim-self-contained)
 
 # Compatibility
 
@@ -11,8 +11,8 @@ BddDotNet support Trimming & AOT. Most of the features are available with some e
 
 # Benefits
 
-AOT allow you to build small apps with good startup time executable application without runtime requirements
+AOT allow you to build small apps with good startup time executable application and **without runtime**
 
-For example `BddDotNetAot` project made with AOT have only ~8MB in size
+For example `BddDotNetAot` project made with AOT have only ~8MB in size for Windows x64
 
 <img width="640" height="434" alt="image" src="https://github.com/user-attachments/assets/92127831-ed7b-4c08-be6c-f425926d6f88" />
