@@ -63,3 +63,13 @@ services.ModelTransformation<CustomModel>();
 using var testApp = await builder.BuildAsync();
 return await testApp.RunAsync();
 ```
+
+# Usage & Limitations
+
+Key points:
+1) Model should have at least 1 constructor. First constructor will be used.
+2) Public properties with `set` are supported
+3) Public fields with are supported
+4) Records are supported
+5) Nested models are not supported for now
+6) Each model transformation should be registered in `Program.cs`
