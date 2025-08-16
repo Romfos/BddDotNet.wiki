@@ -5,6 +5,7 @@
 * [Prerequisites](https://github.com/Romfos/BddDotNet/wiki/Prerequisites)
 * [Setup .NET 8 project with Gherkin support](https://github.com/Romfos/BddDotNet/wiki/Setup-.NET-8-project-with-Gherkin-support)
 * [Setup .NET Framework project](https://github.com/Romfos/BddDotNet/wiki/Setup-.NET-Framework-project)
+* [Trimming & AOT](https://github.com/Romfos/BddDotNet/wiki/Trimming-&-AOT)
 
 **BddDotNet**
 * [Microsoft.Testing.Platform](https://github.com/Romfos/BddDotNet/wiki/Microsoft.Testing.Platform)
