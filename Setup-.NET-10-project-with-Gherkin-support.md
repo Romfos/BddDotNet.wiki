@@ -1,7 +1,8 @@
 0. Before project setup make sure that you install requried prerequisites: [Prerequisites](https://github.com/Romfos/BddDotNet/wiki/Prerequisites)
 1. Create new Console application in Visual Studio or via .NET cli
 
-<img width="893" height="601" alt="image" src="https://github.com/user-attachments/assets/f5147fd8-32d5-481e-b038-9974ac0f965a" />
+<img width="893" height="601" alt="image" src="https://github.com/user-attachments/assets/3cc0c440-0565-4120-9532-19a3e1516a36" />
+
 
 2. Install required nuget packages
 - https://www.nuget.org/packages/BddDotNet
@@ -12,7 +13,7 @@ As the result your .NET project file should looks like:
 <Project Sdk="Microsoft.NET.Sdk">
 
 	<PropertyGroup>
-		<TargetFrameworks>net8.0</TargetFrameworks>
+		<TargetFrameworks>net10.0</TargetFrameworks>
 		<OutputType>Exe</OutputType>
 		<ImplicitUsings>enable</ImplicitUsings>
 		<Nullable>enable</Nullable>
@@ -94,4 +95,4 @@ As the result your solution explorer could looks like this
 
 If you will try to run you application you will see that you scenario is executed
 
-<img alt="image" src="https://github.com/user-attachments/assets/e2e818ca-af79-4f6e-bfe1-ab4a1328029c" />
+<img alt="image" src="https://github.com/user-attachments/assets/dc93478c-4c76-4f3e-b056-7bf2342c2d3e" />
