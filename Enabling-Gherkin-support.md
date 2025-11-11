@@ -3,7 +3,7 @@
 0. **Prerequisites**. Setup BddDotNet project
 1. Add `BddDotNet.Gherkin.SourceGenerator` nuget package
 ```csproj
-<PackageReference Include="BddDotNet.Gherkin.SourceGenerator" Version="1.2.0">
+<PackageReference Include="BddDotNet.Gherkin.SourceGenerator" Version="1.3.0">
   <PrivateAssets>all</PrivateAssets>
   <IncludeAssets>runtime; build; native; contentfiles; analyzers</IncludeAssets>
 </PackageReference>
