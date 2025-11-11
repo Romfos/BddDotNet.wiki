@@ -1,6 +1,3 @@
-> [!WARNING]
-> This feature now is in public preview. Implementation could be changed
-
 # Description
 
 There some cases when could be useful to use C# models in gherkin steeps. 
@@ -41,7 +38,7 @@ Scenario: step with model transformation scenario
 1) You need to install `BddDotNet.Gherkin.Models` nuget package
 
 ```csproj
-<PackageReference Include="BddDotNet.Gherkin.Models" Version="1.1.0-preview" />
+<PackageReference Include="BddDotNet.Gherkin.Models" Version="1.3.0" />
 ```
 
 2) Call `ModelTransformation<CustomModel>()` extension method on `IServiceCollection` type in Program.cs
