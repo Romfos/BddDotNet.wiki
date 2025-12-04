@@ -45,9 +45,9 @@ using var testApp = await builder.BuildAsync();
 return await testApp.RunAsync();
 ```
 
-4. Adding `*.feature` files
+4. Add `*.feature` files
 
-For example you can add `Feature1.feature` file in your application with following content:
+Add `Feature1.feature` file in your application with following content:
 ```gherkin
 Feature: Feature1
 
@@ -60,9 +60,9 @@ Scenario: demo scenario
     Then this is simple then step
 ```
 
-4. Adding step services
+4. Add step services
 
-For example you can add `Steps.cs` with following content:
+Add `Steps.cs` with following content:
 ```csharp
 namespace DemoApp.Steps;
 
