@@ -39,7 +39,7 @@ internal sealed class MyAfterScenario : IAfterScenario
     }
 }
 ```
-2) Register it in `Program.cs` pipeline via `ArgumentTransformation` extension method on `IServiceCollection`
+2) Register it in `Program.cs` pipeline via `BeforeScenario` or `AfterScenario` extension methods on `IServiceCollection`
 
 ```csharp
 using BddDotNet;
