@@ -20,8 +20,8 @@ As the result your .NET project file should looks like:
 	</PropertyGroup>
 
 	<ItemGroup>
-		<PackageReference Include="BddDotNet" Version="1.3.0" />
-		<PackageReference Include="BddDotNet.Gherkin.SourceGenerator" Version="1.3.0">
+		<PackageReference Include="BddDotNet" Version="2.0.0" />
+		<PackageReference Include="BddDotNet.Gherkin.SourceGenerator" Version="2.0.0">
 			<PrivateAssets>all</PrivateAssets>
 			<IncludeAssets>runtime; build; native; contentfiles; analyzers</IncludeAssets>
 		</PackageReference>
@@ -95,4 +95,4 @@ As the result your solution explorer could looks like this
 
 If you will try to run you application you will see that you scenario is executed
 
-<img alt="image" src="https://github.com/user-attachments/assets/dc93478c-4c76-4f3e-b056-7bf2342c2d3e" />
+<img alt="image" src="https://github.com/user-attachments/assets/0676dde0-4f45-402a-b882-83a433561ac5" />
