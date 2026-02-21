@@ -38,7 +38,7 @@ Scenario: step with model transformation scenario
 1) You need to install `BddDotNet.Gherkin.Models` nuget package
 
 ```csproj
-<PackageReference Include="BddDotNet.Gherkin.Models" Version="1.3.0" />
+<PackageReference Include="BddDotNet.Gherkin.Models" Version="2.0.1" />
 ```
 
 2) Call `ModelTransformation<CustomModel>()` extension method on `IServiceCollection` type in Program.cs
