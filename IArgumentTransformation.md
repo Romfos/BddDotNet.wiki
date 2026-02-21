@@ -2,7 +2,7 @@
 
 IArgumentTransformation is public interface with following content:
 ```csharp
-namespace BddDotNet.Extensibility;
+namespace BddDotNet.Arguments;
 
 public interface IArgumentTransformation
 {
@@ -34,7 +34,7 @@ internal sealed class IntegerArgumentTransformation : IArgumentTransformation
 
 ```csharp
 using BddDotNet;
-using BddDotNetAot.Steps;
+using BddDotNet.Arguments;
 using Microsoft.Testing.Platform.Builder;
 
 var builder = await TestApplication.CreateBuilderAsync(args);
