@@ -3,7 +3,7 @@
 **Setup**
 
 * [Prerequisites](https://github.com/Romfos/BddDotNet/wiki/Prerequisites)
-* [Setup .NET 10 project with Gherkin support](https://github.com/Romfos/BddDotNet/wiki/Setup-.NET-10-project-with-Gherkin-support)
+* [Setup .NET project with Gherkin support](https://github.com/Romfos/BddDotNet/wiki/Setup-.NET-project-with-Gherkin-support)
 * [Setup .NET Framework project](https://github.com/Romfos/BddDotNet/wiki/Setup-.NET-Framework-project)
 * [Trimming & AOT](https://github.com/Romfos/BddDotNet/wiki/Trimming-&-AOT)
 
