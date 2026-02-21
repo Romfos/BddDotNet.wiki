@@ -20,7 +20,7 @@ Scenario: checkout form validation test
 1) You need to install `BddDotNet.Gherkin.CSharpExpressions` nuget package
 
 ```csproj
-<PackageReference Include="BddDotNet.Gherkin.CSharpExpressions" Version="1.3.0" />
+<PackageReference Include="BddDotNet.Gherkin.CSharpExpressions" Version="2.0.1" />
 ```
 2) Create class with required fields\methods\properties that will be accessible in scenario. For example
 ```csharp
