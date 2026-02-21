@@ -1,6 +1,6 @@
 # Description
 
-You can write custom code for scenario lifecycle via following interfaces:
+IBeforeScenario and IAfterScenario are two public interfaces that you can use for create custom logic that will be execute before and after scenario:
 
 ```csharp
 namespace BddDotNet.Scenarios;
@@ -18,10 +18,6 @@ public interface IAfterScenario
     Task AfterScenarioAsync(ScenarioContext context, Exception? exception);
 }
 ```
-
-# When it could be useful
-
-IBeforeScenario and IAfterScenario are two public interfaces that you can use for create custom logic that will be execute before and after scenario 
 
 # Example of usage
 
