@@ -1,4 +1,7 @@
 # Description
+
+You can write custom code for scenario lifecycle via following interfaces:
+
 ```csharp
 namespace BddDotNet.Scenarios;
 
