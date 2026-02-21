@@ -11,9 +11,7 @@
 * [Microsoft.Testing.Platform](https://github.com/Romfos/BddDotNet/wiki/Microsoft.Testing.Platform)
 * [Features & Scenarios](https://github.com/Romfos/BddDotNet/wiki/Features-&-Scenarios)
 * [Scenario steps](https://github.com/Romfos/BddDotNet/wiki/Scenario-steps)
-
-**Extensibility**
-* [IArgumentTransformation](https://github.com/Romfos/BddDotNet/wiki/IArgumentTransformation)
+* [Argument transformations](https://github.com/Romfos/BddDotNet/wiki/Argument-transformations)
 
 **Gherkin**
 
