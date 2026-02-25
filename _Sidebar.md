@@ -12,7 +12,7 @@
 * [Features & Scenarios](https://github.com/Romfos/BddDotNet/wiki/Features-&-Scenarios)
 * [Scenario steps](https://github.com/Romfos/BddDotNet/wiki/Scenario-steps)
 
-**BddDotNet extensibility**
+**Extensibility**
 
 * [Argument transformations](https://github.com/Romfos/BddDotNet/wiki/Argument-transformations)
 * [Scenario lifecycle](https://github.com/Romfos/BddDotNet/wiki/Scenario-lifecycle)
