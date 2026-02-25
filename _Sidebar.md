@@ -21,4 +21,4 @@
 
 * [Enabling Gherkin support](https://github.com/Romfos/BddDotNet/wiki/Enabling-Gherkin-support)
 * [Enabling C# expressions for arguments](https://github.com/Romfos/BddDotNet/wiki/Enabling-C%23-expressions-for-arguments)
-* [Model transformations](https://github.com/Romfos/BddDotNet/wiki/Model-transformations)
+* [Enabling model transformations](https://github.com/Romfos/BddDotNet/wiki/Enabling-model-transformations)
