@@ -18,6 +18,7 @@
 * [IBeforeScenario](https://github.com/Romfos/BddDotNet/wiki/IBeforeScenario)
 * [IAfterScenario](https://github.com/Romfos/BddDotNet/wiki/IAfterScenario)
 * [IBeforeStep](https://github.com/Romfos/BddDotNet/wiki/IBeforeStep)
+* [IAfterStep](https://github.com/Romfos/BddDotNet/wiki/IAfterStep)
 
 **Gherkin**
 
