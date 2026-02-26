@@ -11,6 +11,7 @@
 * [Microsoft.Testing.Platform](https://github.com/Romfos/BddDotNet/wiki/Microsoft.Testing.Platform)
 * [Features & Scenarios](https://github.com/Romfos/BddDotNet/wiki/Features-&-Scenarios)
 * [Scenario steps](https://github.com/Romfos/BddDotNet/wiki/Scenario-steps)
+* [Configuration](https://github.com/Romfos/BddDotNet/wiki/Configuration)
 
 **Extensibility**
 
