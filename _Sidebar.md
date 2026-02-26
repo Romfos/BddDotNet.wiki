@@ -15,7 +15,7 @@
 **Extensibility**
 
 * [IArgumentTransformation](https://github.com/Romfos/BddDotNet/wiki/IArgumentTransformation)
-* [Scenario lifecycle](https://github.com/Romfos/BddDotNet/wiki/Scenario-lifecycle)
+* [IBeforeScenario](https://github.com/Romfos/BddDotNet/wiki/IBeforeScenario)
 
 **Gherkin**
 
