@@ -17,6 +17,7 @@
 * [IArgumentTransformation](https://github.com/Romfos/BddDotNet/wiki/IArgumentTransformation)
 * [IBeforeScenario](https://github.com/Romfos/BddDotNet/wiki/IBeforeScenario)
 * [IAfterScenario](https://github.com/Romfos/BddDotNet/wiki/IAfterScenario)
+* [IBeforeStep](https://github.com/Romfos/BddDotNet/wiki/IBeforeStep)
 
 **Gherkin**
 
