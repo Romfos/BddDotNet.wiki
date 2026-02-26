@@ -1,6 +1,6 @@
 # Description
 
-IBeforeScenario and IAfterScenario are two public interfaces that you can use for create custom logic that will be execute before and after scenario:
+You can use IBeforeScenario for create custom logic that will be executed before each scenario:
 
 ```csharp
 namespace BddDotNet.Scenarios;
@@ -8,14 +8,6 @@ namespace BddDotNet.Scenarios;
 public interface IBeforeScenario
 {
     Task BeforeScenarioAsync(ScenarioContext context);
-}
-```
-```csharp
-namespace BddDotNet.Scenarios;
-
-public interface IAfterScenario
-{
-    Task AfterScenarioAsync(ScenarioContext context, Exception? exception);
 }
 ```
 
@@ -30,16 +22,8 @@ internal sealed class MyBeforeScenario : IBeforeScenario
         Console.WriteLine($"MyBeforeScenario {context.Scenario}, {context.Feature}");
     }
 }
-
-internal sealed class MyAfterScenario : IAfterScenario
-{
-    public async Task AfterScenarioAsync(ScenarioContext context, Exception? exception)
-    {
-        Console.WriteLine($"MyBeforeScenario {context.Scenario}, {context.Feature}");
-    }
-}
 ```
-2) Register it in `Program.cs` pipeline via `BeforeScenario` or `AfterScenario` extension methods on `IServiceCollection`
+2) Register it in `Program.cs` pipeline via `BeforeScenario` extension methods on `IServiceCollection`
 
 ```csharp
 using BddDotNet;
@@ -51,7 +35,6 @@ var builder = await TestApplication.CreateBuilderAsync(args);
 var services = builder.AddBddDotNet();
 
 services.BeforeScenario<MyBeforeScenario>();
-services.AfterScenario<MyAfterScenario>();
 
 services.SourceGeneratedGherkinScenarios();
 services.SourceGeneratedGherkinSteps();
