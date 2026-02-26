@@ -1,6 +1,6 @@
 # Description
 
-You can use IBeforeStep for create custom logic that will be executed before each step:
+You can use `IBeforeStep` for create custom logic that will be executed before each step:
 
 ```csharp
 namespace BddDotNet.Steps;
