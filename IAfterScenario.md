@@ -1,6 +1,6 @@
 # Description
 
-You can use IAfterScenario for create custom logic that will be executed after each scenario:
+You can use `IAfterScenario` for create custom logic that will be executed after each scenario:
 
 ```csharp
 namespace BddDotNet.Scenarios;
