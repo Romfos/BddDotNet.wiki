@@ -52,7 +52,7 @@ return await testApp.RunAsync();
 3) Now you can consume `int` arguments in steps
 ```csharp
 [When("this is step with integer argument '(.*)'")]
-public void Step3(int actual) // now you can have int arguments
+public void Step3(int actual)
 {
 }
 ```
