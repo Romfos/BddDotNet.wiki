@@ -43,6 +43,33 @@ services.Scenario<ScenarioTests>("feature1", "scenario1", async context =>
 });
 ```
 
+# Fallback
+
+You can use `Fallback` extension to execute code in case if no relevant step found:
+
+```cs
+services.Scenario("feature1", "scenario1", async scenario =>
+{
+    await scenario.Given("this is given step");
+    await scenario.Then("this is stpe without handler");
+});
+
+services.Given(new("this is given step"), () =>
+{
+    Console.WriteLine("This is the given step.");
+});
+
+services.Fallback(async context =>
+{
+    Console.WriteLine($"This is fallback for `{context.Type} {context.Text}`");
+});
+```
+
+Result:
+
+<img alt="image" src="https://github.com/user-attachments/assets/ee67ffec-8acb-498c-8eae-a1b54827e49b" />
+
+
 # Gherkin data table argument
 
 You can use tables is gherkin to pass data arguments
