@@ -20,13 +20,13 @@ You can create class for argument transformation. For example this class will co
 ```csharp
 internal sealed class IntegerArgumentTransformation : IArgumentTransformation
 {
-    public ValueTask<object?> TransformAsync(object? input, Type targetType)
+    public async ValueTask<object?> TransformAsync(object? input, Type targetType)
     {
         if (input is string stringValue && targetType == typeof(int))
         {
-            return new(int.Parse(stringValue));
+            return int.Parse(stringValue);
         }
-        return new(input);
+        return input;
     }
 }
 ```
