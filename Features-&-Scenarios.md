@@ -10,18 +10,10 @@ To add a scenario you need to use `Scenario` extension method on this `IServiceC
 
 For example this is scenario with 3 steps:
 ```csharp
-services.Scenario<Program>("feature1", "scenario1", async scenario =>
+services.Scenario("feature1", "scenario1", async scenario =>
 {
     await scenario.Given("this is given step");
     await scenario.When("this is when step");
     await scenario.Then("this is then step");
 });
 ```
-
-# Feature class type
-
-Generic argument `<Program>` in this api is a type related to current feature where it was declared. 
-This is needed for discoverability like assembly name, namespace, e.t.c
-
-
-
