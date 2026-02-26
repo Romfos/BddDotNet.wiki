@@ -23,7 +23,7 @@ internal sealed class MyBeforeScenario : IBeforeScenario
     }
 }
 ```
-2) Register it in `Program.cs` pipeline via `BeforeScenario` extension methods on `IServiceCollection`
+2) Register it in `Program.cs` pipeline via `BeforeScenario` extension method on `IServiceCollection`
 
 ```csharp
 using BddDotNet;
