@@ -12,11 +12,11 @@ services.Configure(new BddDotNetOptions()
 
 ## Concurrent execution
 
-> [!WARNING]
-> This feature now in preview mode and could be changed in future
-
 You can run scenarios in concurrent mode via `MaxConcurrentTasks` property:
 ```cs
 services.Configure(new() { MaxConcurrentTasks = 5 });
 ```
+
+> [!WARNING]
+> This feature now in preview mode and could be changed in future
 
