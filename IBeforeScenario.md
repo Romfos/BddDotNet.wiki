@@ -1,6 +1,6 @@
 # Description
 
-You can use IBeforeScenario for create custom logic that will be executed before each scenario:
+You can use `IBeforeScenario` for create custom logic that will be executed before each scenario:
 
 ```csharp
 namespace BddDotNet.Scenarios;
