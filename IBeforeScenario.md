@@ -45,5 +45,6 @@ return await testApp.RunAsync();
 
 Result:
 
-<img width="718" height="279" alt="image" src="https://github.com/user-attachments/assets/6411786e-14da-40d6-b4c2-237c9579cdfa" />
+<img alt="image" src="https://github.com/user-attachments/assets/f5db2799-7dda-43c1-85f2-b96b332a4b3b" />
+
 
