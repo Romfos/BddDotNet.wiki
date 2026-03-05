@@ -1,5 +1,5 @@
 > [!WARNING]
-> We recommend to use .NET 8+ runtime if possible. Use .NET Framework only if no other option.
+> We recommend to use .NET 10+ runtime if possible. Use .NET Framework only if no other option.
 
 .NET Framework project setup is the same as for .NET 10, but it require some additional configuration.
 
