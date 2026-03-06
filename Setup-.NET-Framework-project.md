@@ -8,7 +8,7 @@ Main guide for project setup: [Setup .NET 10 project with Gherkin support](https
 
 ### 1. Minimal supported version of .NET Framework is 4.8
 
-Target framework should be at least `net48`. We recommend to use latest if possible `net481`.
+Target framework should be at least `net48`. We recommend to use latest `net481` if possible.
 
 Official MS guide: [Framework targeting overview](https://learn.microsoft.com/en-us/visualstudio/ide/visual-studio-multi-targeting-overview)
 
