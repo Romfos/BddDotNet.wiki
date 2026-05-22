@@ -3,7 +3,7 @@
 
 .NET Framework project setup is the same as for .NET 10, but it require some additional configuration.
 
-Main guide for project setup: [Setup .NET 10 project with Gherkin support](https://github.com/Romfos/BddDotNet/wiki/Setup-.NET-10-project-with-Gherkin-support)
+Main guide for project setup: [Setup .NET project with Gherkin support](https://github.com/Romfos/BddDotNet/wiki/Setup-.NET-project-with-Gherkin-support)
 
 
 ### 1. Minimal supported version of .NET Framework is 4.8
