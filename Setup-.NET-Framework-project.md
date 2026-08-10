@@ -1,5 +1,5 @@
-> [!WARNING]
-> We recommend to use .NET 10+ runtime if possible. Use .NET Framework only if no other option.
+> [!CAUTION]
+> .NET Framework support is deprecated. Version `2.2.0` is the latest with .NET Framework support. We recommend to use modern .NET 10+ runtimes.
 
 .NET Framework project setup is the same as for .NET 10, but it require some additional configuration.
 
