@@ -4,5 +4,4 @@
 - [Reqnroll plugin](https://marketplace.visualstudio.com/items?itemName=Reqnroll.ReqnrollForVisualStudio2022) for Visual Studio or [Cucumber plugin](https://marketplace.visualstudio.com/items?itemName=CucumberOpen.cucumber-official) for Visual Studio Code
 
 # Supported runtimes
-- .NET 10 or never (we recommend to use .NET 10 as best option if possible)
-- .NET Framework 4.8 or never
+- .NET 10+
