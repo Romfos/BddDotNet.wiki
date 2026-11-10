@@ -13,6 +13,6 @@ BddDotNet support Trimming & AOT. Most of the features are available with some e
 
 AOT allow you to build small apps with good startup time executable application that are **compiled to native code**
 
-For example `BddDotNetAot` project made with AOT have only ~8MB in size for .NET 10 (Windows x64 build)
+For example `BddDotNetAot` project made with AOT have only ~12MB in size for .NET 11 (Windows x64 build)
 
-<img width="750" height="434" alt="image" src="https://github.com/user-attachments/assets/ce28f0ae-320e-4671-b173-d4f479252f40" />
+<img width="786" height="490" alt="image" src="https://github.com/user-attachments/assets/419a7980-052c-4e28-98a1-b15a24ac1576" />
