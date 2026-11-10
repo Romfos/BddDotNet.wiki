@@ -13,15 +13,15 @@ As the result your .NET project file should looks like:
 <Project Sdk="Microsoft.NET.Sdk">
 
 	<PropertyGroup>
-		<TargetFrameworks>net10.0</TargetFrameworks>
+		<TargetFrameworks>net11.0</TargetFrameworks>
 		<OutputType>Exe</OutputType>
 		<ImplicitUsings>enable</ImplicitUsings>
 		<Nullable>enable</Nullable>
 	</PropertyGroup>
 
 	<ItemGroup>
-		<PackageReference Include="BddDotNet" Version="3.0.0" />
-		<PackageReference Include="BddDotNet.Gherkin.SourceGenerator" Version="3.0.0">
+		<PackageReference Include="BddDotNet" Version="3.1.0" />
+		<PackageReference Include="BddDotNet.Gherkin.SourceGenerator" Version="3.1.0">
 			<PrivateAssets>all</PrivateAssets>
 			<IncludeAssets>runtime; build; native; contentfiles; analyzers</IncludeAssets>
 		</PackageReference>
